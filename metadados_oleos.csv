@@ -1,0 +1,104 @@
+﻿Oil,nome_cientifico,familia,parte_planta,origem_regiao,revisar,nota,genero,rotulo_origem,familia_alvo
+Soybean,Glycine max,Fabaceae,semente,Outras,False,,Glycine,não-amazônico,Fabaceae
+Rapeseed,Brassica napus,Brassicaceae,semente,Outras,False,,Brassica,não-amazônico,Brassicaceae
+Palm,Elaeis guineensis,Arecaceae,polpa (mesocarpo),Outras,True,Perfil compatível com óleo de mesocarpo; confirmar na fonte,Elaeis,não-amazônico,Arecaceae
+Peanut,Arachis hypogaea,Fabaceae,semente,Outras,False,,Arachis,não-amazônico,Fabaceae
+Sunflower,Helianthus annuus,Asteraceae,semente,Outras,False,,Helianthus,não-amazônico,Asteraceae
+Cottonseed,Gossypium hirsutum,Malvaceae,semente,Outras,False,,Gossypium,não-amazônico,Malvaceae
+Corn,Zea mays,Poaceae,gérmen,Outras,False,,Zea,não-amazônico,Poaceae
+Camellia,Camellia oleifera,Theaceae,semente,Outras,False,,Camellia,não-amazônico,Outras
+Coconut,Cocos nucifera,Arecaceae,amêndoa (endosperma),Outras,False,,Cocos,não-amazônico,Arecaceae
+Olive,Olea europaea,Oleaceae,polpa (mesocarpo),Outras,False,,Olea,não-amazônico,Outras
+Flaxseed (Linseed),Linum usitatissimum,Linaceae,semente,Outras,False,,Linum,não-amazônico,Outras
+Jackfruit seed,Artocarpus heterophyllus,Moraceae,semente,Outras,False,,Artocarpus,não-amazônico,Outras
+Papaya seed,Carica papaya,Caricaceae,semente,Outras,False,,Carica,não-amazônico,Outras
+Avocado seed,Persea americana,Lauraceae,semente,Outras,False,,Persea,não-amazônico,Outras
+Pomegranate seed,Punica granatum,Lythraceae,semente,Outras,False,Antiga Punicaceae,Punica,não-amazônico,Outras
+Cheery kernel,Prunus avium,Rosaceae,amêndoa (caroço),Outras,False,,Prunus,não-amazônico,Rosaceae
+Sweet cherry seed,Prunus avium,Rosaceae,semente,Outras,False,,Prunus,não-amazônico,Rosaceae
+Sour cherry seed,Prunus cerasus,Rosaceae,semente,Outras,False,,Prunus,não-amazônico,Rosaceae
+Custard-apple seed,Annona squamosal,Annonaceae,semente,Outras,False,,Annona,não-amazônico,Outras
+Cress,Lepidium sativum L.,Brassicaceae,semente,Outras,False,,Lepidium,não-amazônico,Brassicaceae
+Mustard,Brassica juncea,Brassicaceae,semente,Outras,False,Confirmar espécie (B. juncea ou B. nigra),Brassica,não-amazônico,Brassicaceae
+Walnut,Juglans regia,Juglandaceae,semente,Outras,False,,Juglans,não-amazônico,Outras
+Wheat germ,Triticum aestivum,Poaceae,gérmen,Outras,False,,Triticum,não-amazônico,Poaceae
+Safflower,Carthamus tintorius,Asteraceae,semente,Outras,False,,Carthamus,não-amazônico,Asteraceae
+Grape seed,Vitis vinifera,Vitaceae,semente,Outras,False,,Vitis,não-amazônico,Outras
+Pumpkin seed,Cucurbita sp.,Cucurbitaceae,semente,Outras,True,Espécie não especificada,Cucurbita,não-amazônico,Cucurbitaceae
+Sesame,Sesamum indicum,Pedaliaceae,semente,Outras,False,,Sesamum,não-amazônico,Outras
+Rice bran,Oryza sativa,Poaceae,farelo,Outras,False,,Oryza,não-amazônico,Poaceae
+Almond,Prunus dulcis,Rosaceae,amêndoa,Outras,False,,Prunus,não-amazônico,Rosaceae
+Date Palm Seed,Phoenix dactylifera,Arecaceae,semente,Outras,False,,Phoenix,não-amazônico,Arecaceae
+Evening Primrose,Oenothera biennis,Onagraceae,semente,Outras,False,,Oenothera,não-amazônico,Outras
+Perilla seed,Perilla frutescens,Lamiaceae,semente,Outras,False,,Perilla,não-amazônico,Outras
+Eucommia ulmoides Oliver seed,Eucommia ulmoides,Eucommiaceae,semente,Outras,False,,Eucommia,não-amazônico,Outras
+Peony seed,Paeonia sp.,Paeoniaceae,semente,Outras,True,Confirmar espécie (P. suffruticosa ou P. ostii),Paeonia,não-amazônico,Outras
+Sea buckthorn seed,Hippophae rhamnoides,Elaeagnaceae,semente,Outras,False,,Hippophae,não-amazônico,Outras
+Acer truncatum Bunge seed,Acer truncatum,Sapindaceae,semente,Outras,False,Antiga Aceraceae,Acer,não-amazônico,Sapindaceae
+Torreya grandis seed,Torreya grandis,Taxaceae,semente,Outras,False,,Torreya,não-amazônico,Outras
+Milk thistle seed,Silybum marianum,Asteraceae,semente,Outras,False,,Silybum,não-amazônico,Asteraceae
+Tomato seed,Solanum lycopersicum,Solanaceae,semente,Outras,False,,Solanum,não-amazônico,Solanaceae
+Canola,Brassica rapa,Brassicaceae,semente,Outras,True,Cultivar de B. napus (ou B. rapa),Brassica,não-amazônico,Brassicaceae
+Castor,Ricinus communis,Euphorbiaceae,semente,Outras,False,,Ricinus,não-amazônico,Euphorbiaceae
+Hazelnut,Corylus avellana,Betulaceae,semente,Outras,False,,Corylus,não-amazônico,Outras
+Jatropha,Jatropha curcas,Euphorbiaceae,semente,Outras,False,,Jatropha,não-amazônico,Euphorbiaceae
+Karanja (Pongamia),Millettia pinnata,Fabaceae,semente,Outras,False,Sinônimo: Pongamia pinnata,Millettia,não-amazônico,Fabaceae
+Mahua,Madhuca indica,Sapotaceae,semente,Outras,True,Confirmar espécie (M. longifolia ou M. indica),Madhuca,não-amazônico,Outras
+Neem (margosa),Azadirachta indica,Meliaceae,semente,Outras,False,,Azadirachta,não-amazônico,Outras
+Rubber seed,Hevea brasiliensis,Euphorbiaceae,semente,Outras,False,,Hevea,não-amazônico,Euphorbiaceae
+Oats,Avena sativa,Poaceae,semente,Outras,False,,Avena,não-amazônico,Poaceae
+Buckwheat,Polygonum fagopyrum,Polygonaceae,semente,Outras,False,,Polygonum,não-amazônico,Outras
+Pistachio,Pistacia atlantica,Anacardiaceae,fruto,Outras,False,,Pistacia,não-amazônico,Outras
+Maple tree (silver),Acer saccharinum,Sapindaceae,folha,Outras,False,,Acer,não-amazônico,Sapindaceae
+Maple tree (sugar),Acer saccharum,Sapindaceae,folha,Outras,False,,Acer,não-amazônico,Sapindaceae
+Argan,Argania spinosa,Sapotaceae,semente,Outras,False,,Argania,não-amazônico,Outras
+Gokhru,Tribulus terrestris,Zygophyllaceae,folha,Outras,False,,Tribulus,não-amazônico,Outras
+Melon seed,Cucumis melo,Cucurbitaceae,semente,Outras,False,,Cucumis,não-amazônico,Cucurbitaceae
+Tobacco,Nicotiana tabacum,Solanaceae,semente,Outras,False,,Nicotiana,não-amazônico,Solanaceae
+Paprika seed,Capsicum annuum,Solanaceae,semente,Outras,False,,Capsicum,não-amazônico,Solanaceae
+Salicornia seed,Salicornia bigelovii,Amaranthaceae,semente,Outras,False,,Salicornia,não-amazônico,Amaranthaceae
+Blackcurrant seed,Ribes nigrum,Grossulariaceae,semente,Outras,False,,Ribes,não-amazônico,Outras
+Black cumin,Nigella sativa,Ranunculaceae,semente,Outras,False,,Nigella,não-amazônico,Outras
+Watermelon seed,Citrullus lanatus,Cucurbitaceae,semente,Outras,False,,Citrullus,não-amazônico,Cucurbitaceae
+Cactus pear,Opuntia ficus-indica,Cactaceae,fruto,Outras,False,,Opuntia,não-amazônico,Outras
+Amaranth seed,Amaranthus hypochondriacus,Amaranthaceae,semente,Outras,False,,Amaranthus,não-amazônico,Amaranthaceae
+Niger seed,Guizotia abyssinica,Asteraceae,semente,Outras,False,,Guizotia,não-amazônico,Asteraceae
+Lupin,Lupinus mexicanus,Fabaceae,semente,Outras,False,,Lupinus,não-amazônico,Fabaceae
+Artichoke,Cynara scolymus,Asteraceae,semente,Outras,False,,Cynara,não-amazônico,Asteraceae
+Onion,Allium cepa,Amaryllidaceae,bulbo,Outras,False,,Allium,não-amazônico,Outras
+Cumin,Cuminum cyminum,Apiaceae,semente,Outras,False,,Cuminum,não-amazônico,Outras
+Borage,Borago officinalis,Boraginaceae,semente,Outras,False,,Borago,não-amazônico,Outras
+Quinoa,Chenopodium quinoa,Amaranthaceae,semente,Outras,False,,Chenopodium,não-amazônico,Amaranthaceae
+Purple amaranth,Amaranth caudatus,Amaranthaceae,semente,Outras,False,,Amaranth,não-amazônico,Amaranthaceae
+Red amaranth,Amaranth cruentus,Amaranthaceae,semente,Outras,False,,Amaranth,não-amazônico,Amaranthaceae
+African bean,Pentaclethra macrophylla,Fabaceae,semente,Outras,False,,Pentaclethra,não-amazônico,Fabaceae
+Kenaf,Hibiscus cannabinus,Malvaceae,semente,Outras,False,,Hibiscus,não-amazônico,Malvaceae
+Hemp,Cannabis sativa,Cannabaceae,semente,Outras,False,,Cannabis,não-amazônico,Outras
+Fenugreek,Trigonella foenum-graecum,Fabaceae,semente,Outras,False,,Trigonella,não-amazônico,Fabaceae
+Cranberry seed,Vaccinium oxycoccos,Ericaceae,semente,Outras,False,,Vaccinium,não-amazônico,Outras
+Camelina,Camelina sativa,Brassicaceae,semente,Outras,False,,Camelina,não-amazônico,Brassicaceae
+Stock,Matthiola tricuspidata,Brassicaceae,semente,Outras,False,,Matthiola,não-amazônico,Brassicaceae
+Purslane,Portulaca oleracea,Portulacaceae,semente,Outras,False,,Portulaca,não-amazônico,Outras
+Chia,Salvia hispanica,Lamiaceae,semente,Outras,False,,Salvia,não-amazônico,Outras
+Raspberry seed,Rubus idaeus,Rosaceae,semente,Outras,False,,Rubus,não-amazônico,Rosaceae
+Salicorn,Salicornia europaea,Amaranthaceae,semente,Outras,False,,Salicornia,não-amazônico,Amaranthaceae
+Pequi,Caryocar brasiliense,Caryocaraceae,polpa,Outras,False,,Caryocar,não-amazônico,Outras
+Babassu,Attalea speciosa,Arecaceae,amêndoa,Amazônia,False,Ocorre também em zona de transição,Attalea,amazônico,Arecaceae
+Murumuru fat,Astrocaryum murumuru,Arecaceae,amêndoa,Amazônia,False,,Astrocaryum,amazônico,Arecaceae
+Ucuuba fat,Virola surinamensis,Myristicaceae,semente,Amazônia,False,,Virola,amazônico,Outras
+Cupuassu fat,Theobroma grandiflorum,Malvaceae,semente,Amazônia,False,,Theobroma,amazônico,Malvaceae
+Bacuri fat,Platonia insignis,Clusiaceae,semente,Amazônia,False,,Platonia,amazônico,Clusiaceae
+Bacuri pulp,Platonia insignis,Clusiaceae,polpa,Amazônia,False,Mesma espécie de Bacuri fat,Platonia,amazônico,Clusiaceae
+Buriti,Mauritia flexuosa,Arecaceae,polpa,Amazônia,False,,Mauritia,amazônico,Arecaceae
+Pracaxi,Pentaclethra macroloba,Fabaceae,semente,Amazônia,False,,Pentaclethra,amazônico,Fabaceae
+Andiroba,Carapa guianensis,Meliaceae,semente,Amazônia,False,,Carapa,amazônico,Outras
+Patawa,Oenocarpus bataua,Arecaceae,polpa,Amazônia,False,,Oenocarpus,amazônico,Arecaceae
+Passion seed,Passiflora edulis,Passifloraceae,semente,Amazônia,True,Espécie de ampla distribuição,Passiflora,amazônico,Outras
+Brazil nut,Bertholletia excelsa,Lecythidaceae,semente (amêndoa),Amazônia,False,,Bertholletia,amazônico,Outras
+Açai,Euterpe oleracea,Arecaceae,polpa,Amazônia,False,,Euterpe,amazônico,Arecaceae
+Guava,Psidium guajava,Myrtaceae,semente,Amazônia,True,Espécie de ampla distribuição,Psidium,amazônico,Outras
+Tucumã,Astrocaryum vulgare,Arecaceae,polpa,Amazônia,True,Confirmar parte usada,Astrocaryum,amazônico,Arecaceae
+Tucumã kernel,Astrocaryum vulgare,Arecaceae,semente,Amazônia,True,Confirmar parte usada,Astrocaryum,amazônico,Arecaceae
+Bacupari pulp,Garcinia brasiliensis,Clusiaceae,polpa,Amazônia,False,,Garcinia,amazônico,Clusiaceae
+Bacupari seed,Garcinia brasiliensis,Clusiaceae,semente,Amazônia,False,,Garcinia,amazônico,Clusiaceae
+Pupunha pulp,Bactris gasipaes,Arecaceae,polpa,Amazônia,False,,Bactris,amazônico,Arecaceae
